@@ -1,0 +1,4 @@
+jsonpath-python
+jsondiff==2.2.1
+python-jsonpath==1.3.2
+PyYAML==6.0.2
